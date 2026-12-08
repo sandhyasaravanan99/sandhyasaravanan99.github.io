@@ -1,6 +1,6 @@
 ---
 title: "Humble Primer on Approximation Algorithms"
-summary: "Some problems are so hard that finding the perfect answer would take forever. Approximation algorithms ask a humbler question: how close can we get, quickly, and how do we know?"
+summary: "Okay, we don't have to find the maximum, can we find something that's reasonably high, and quickly?"
 math: true
 ---
 
@@ -22,7 +22,7 @@ With this intuition, let's define an approximation algorithm.
 
 We need examples. Let's examine a famous example, the Minimum Vertex Cover problem aka one of the problems that made me zone out of TCS lectures. The formulation of the Minimum Vertex Cover problem is as follows:
 
-> Given an undirected graph $$G = (V, E)$$, a **vertex cover** is a set $$C \subseteq V$$ such that every edge has at least one endpoint in $$C$$ i.e. $$\forall (i, j) \in E, \quad i \in C \text{ or } j \in C.$$
+> Given an undirected graph $$G = (V, E)$$, a **vertex cover** is a set of vertices $$C \subseteq V$$ such that every edge has at least one endpoint in $$C$$ i.e. $$\forall (i, j) \in E, \quad i \in C \text{ or } j \in C.$$
 > Output the vertex cover of smallest size.
 
 We are now going for a different formulation of the same problem, what we call the integer programming formulation.
@@ -78,7 +78,7 @@ $$
 Therefore
 
 $$
-|C| = \sum_{i \in C} 1 \leq \sum_{i \in C} 2x_i^\star \leq 2 \sum_{i \in V} x_i^\star = 2\text{times the solution to the LP relaxation}
+|C| = \sum_{i \in C} 1 \leq \sum_{i \in C} 2x_i^\star \leq 2 \sum_{i \in V} x_i^\star = 2\text{ times the solution to the LP relaxation}
 $$
 
 Since the solution to the LP relaxation is smaller than or equal to the solution to the integer programming formulation (which is the optimal solution), we have that the minimum size of the vertex cover is smaller than or equal to twice the optimal solution.

@@ -5,7 +5,7 @@ title: Blog
 
 ## Blog
 
-Notes on research, engineering, and things I am currently exploring.
+Some scribbles related to research, engineering, and things I am learning.
 
 <div class="blog-list">
 {% assign posts_count = site.posts | size %}

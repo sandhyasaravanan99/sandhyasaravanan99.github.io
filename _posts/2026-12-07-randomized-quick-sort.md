@@ -4,6 +4,8 @@ summary: "Me making the most of my final exam for Algorithms"
 math: true
 ---
 
+Note. This assumes you know basic probability theory, I hope to eventually rewrite it to make it prerequisite-free.
+
 What is randomized quick sort?
 
 You are given an array $$A$$ of $$n$$ elements. Your job is to sort it. If $$n=1$$, then this array is already sorted. Else, pick an element from the array uniformly at random and call it pivot $$p$$. Let $$L$$ consist of the elements smaller than $$p$$ (in the same current unsorted order), and $$R$$ consist of the elements larger than $$p$$. Then $$\mathrm{sorted}(A)$$ is nothing but $$\mathrm{sorted}(L), p, \mathrm{sorted}(R)$$. You see the recursive nature of the algorithm.
